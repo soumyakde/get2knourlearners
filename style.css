@@ -119,6 +119,16 @@
   .nav-cta:hover { background: var(--gold); color: var(--paper); }
   @media (max-width: 760px) { .navlinks { display: none; } }
 
+  /* -------- Coming-soon strip -------- */
+  .coming-strip { background: var(--ink); color: var(--paper); font-size: 0.86rem; }
+  .coming-strip-inner {
+    max-width: 1080px; margin: 0 auto; padding: 10px 28px;
+    display: flex; gap: 8px 14px; flex-wrap: wrap; align-items: baseline;
+  }
+  .coming-strip strong { font-weight: 700; }
+  .coming-strip a { color: var(--paper); font-weight: 600; text-underline-offset: 3px; white-space: nowrap; }
+  .coming-strip a:hover, .coming-strip a:focus-visible { text-decoration-thickness: 2px; outline: none; }
+
   /* -------- Buttons -------- */
   .btn {
     display: inline-flex; align-items: center; gap: 8px;
