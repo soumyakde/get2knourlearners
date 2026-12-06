@@ -9,70 +9,49 @@
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
 <link rel="stylesheet" href="style.css">
-<style>
-  .next-hero { padding: 80px 0 56px; border-bottom: 1px solid var(--line); }
-  .next-hero h1 { font-size: clamp(1.6rem, 7vw, 2.8rem); max-width: 22ch; overflow-wrap: anywhere; }
-  .status-pill {
-    display: inline-block; margin-top: 18px; padding: 5px 12px;
-    font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase;
-    color: var(--gold); border: 1px solid var(--gold);
-  }
-  .next-hero .tagline { font-size: 1.08rem; color: var(--ink-soft); max-width: 60ch; margin-top: 18px; }
-  .change-list { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); }
-  .change-head, .change-row { display: grid; grid-template-columns: 1fr 1.6fr; gap: 1px; }
-  .change-head > div, .change-row > div { background: var(--card-bg); padding: 18px 22px; }
-  .change-head > div {
-    font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em;
-    text-transform: uppercase; font-weight: 600; color: var(--ink-soft);
-  }
-  .change-head > div + div { color: var(--gold); }
-  .change-row .was { font-size: 0.9rem; color: var(--ink-soft); }
-  .change-row .now { font-size: 0.92rem; color: var(--ink); }
-  @media (max-width: 700px) {
-    .change-head { display: none; }
-    .change-row { grid-template-columns: 1fr; }
-    .change-row .was::before { content: "Research version: "; font-family: var(--font-mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; display: block; }
-    .change-row .now::before { content: "2.0 (planned): "; font-family: var(--font-mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gold); display: block; }
-  }
-  .three-up { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  @media (max-width: 880px) { .three-up { grid-template-columns: 1fr; } }
-  .three-up .instrument-card h3 { margin-bottom: 10px; }
-</style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 
-<nav class="topnav">
-  <div class="topnav-inner">
-    <div class="brand"><img src="assets/logo-icon.png" alt="Get2KnoUrLearners logo">Get2Kno<span class="dot">Ur</span>Learners</div>
-    <div class="navlinks">
-      <a href="index.html#beyond-the-score">Philosophy</a>
-      <a href="index.html#how-it-works">How It Works</a>
-      <a href="index.html#science">The Science</a>
-      <a href="index.html#features">Features</a>
-      <a href="index.html#researchers">For Researchers</a>
-      <a href="index.html#get-started">Demo</a>
-      <a href="about.html">About</a>
-    </div>
-    <a class="nav-cta" href="index.html#get-started">Request a Demo</a>
-  </div>
-</nav>
-
-<header class="next-hero">
-  <div class="container">
-    <span class="eyebrow">What's coming</span>
-    <h1>Get2KnoUrLearners 2.0</h1>
-    <span class="status-pill">In design &middot; not yet released</span>
-    <p class="tagline">The research version of this platform (Basics4AI) was built for one study and used with more than 100 students. We are now designing 2.0 for organizations that want to run their own programs. It is in design, and nothing on this page is available yet.</p>
+<header class="sitebar">
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="assets/logo-icon.png" alt="" width="34" height="34"><span>Get2Kno<span class="ur">Ur</span>Learners</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html#beyond-the-score">Philosophy</a></li>
+      <li><a href="index.html#how-it-works">How it works</a></li>
+      <li><a href="index.html#science">The science</a></li>
+      <li><a href="index.html#features">Features</a></li>
+      <li><a href="whats-next.html" aria-current="page">What's coming</a></li>
+      <li><a href="about.html">About</a></li>
+      <li class="nav-demo"><a class="btn" href="index.html#get-started"><span>Request a Demo</span><span class="arr" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
+    </nav>
+    <a class="btn" href="index.html#get-started"><span>Request a Demo</span><span class="arr" aria-hidden="true">&rarr;</span></a>
   </div>
 </header>
 
-<section class="block">
-  <div class="container">
-    <div class="block-head">
+<main id="main">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-card solo">
+      <span class="eyebrow">What's coming</span>
+      <h1>Get2KnoUrLearners 2.0</h1>
+      <span class="status-pill">In design &middot; not yet released</span>
+      <p class="lede">The research version of this platform (Basics4AI) was built for one study and used with learners. We are now designing 2.0 for organizations that want to run their own programs. It is in design, and nothing on this page is available yet.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="head">
       <span class="eyebrow">What changes</span>
       <h2>From the research version to 2.0</h2>
     </div>
-    <div class="change-list">
+    <div class="change">
       <div class="change-head"><div>Research version</div><div>2.0 (planned)</div></div>
       <div class="change-row">
         <div class="was">Built for one research study</div>
@@ -106,42 +85,58 @@
   </div>
 </section>
 
-<section class="block alt">
-  <div class="container">
-    <div class="block-head">
+<section class="section">
+  <div class="wrap">
+    <div class="head">
       <span class="eyebrow">What to expect</span>
       <h2>Order of release, and what stays the same</h2>
     </div>
     <div class="three-up">
-      <div class="instrument-card">
+      <article class="card">
         <h3>Order of release</h3>
         <p>The first release covers running a program: accounts, plans, delivery, scoring and cohort views. A later release adds deeper statistics. After that come AI-assisted reflection coding, educator prompts and full reports. No dates yet.</p>
-      </div>
-      <div class="instrument-card">
+      </article>
+      <article class="card">
         <h3>What stays the same</h3>
-        <p>The research-grounded instruments (adapted for children). The platform measures and reports, and gives no verdicts. Educators stay in charge.</p>
-      </div>
-      <div class="instrument-card">
+        <p>The engagement instruments, adapted for children from published research. The platform measures and reports, and gives no verdicts. Educators stay in charge.</p>
+      </article>
+      <article class="card">
         <h3>What it does not claim</h3>
-        <p>2.0 doesn't tell you whether a program worked. It gives you traceable evidence to judge that yourself. Content, engagement and motivation are reported side by side; a single blended index is a possible future feature, added on request.</p>
-      </div>
+        <p>2.0 doesn't tell you whether a program worked. It gives you traceable evidence to judge that yourself. Content knowledge and engagement are reported side by side; a single blended index is a possible future feature, added on request.</p>
+      </article>
+      <article class="card wide">
+        <h3>Motivation and interest</h3>
+        <p>2.0 drops the Situational Motivation Scale. Instead, we plan to infer interest from learners' longitudinal responses, using the first two phases of Hidi and Renninger's four-phase model of interest development: triggered situational interest and maintained situational interest (Hidi &amp; Renninger, 2006). This is in design and not yet available.</p>
+      </article>
+    </div>
+    <p class="refs" style="margin-top:1.25rem">
+      <strong>Source.</strong><br>
+      Hidi, S., &amp; Renninger, K. A. (2006). The four-phase model of interest development. <em>Educational Psychologist, 41</em>(2), 111–127. <a href="https://doi.org/10.1207/s15326985ep4102_4">doi.org/10.1207/s15326985ep4102_4</a>
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>Want to follow along, or be part of a pilot?</h2>
+      <a class="btn" href="index.html#get-started"><span>Talk to us about a pilot</span><span class="arr" aria-hidden="true">&rarr;</span></a>
     </div>
   </div>
 </section>
 
-<section class="block alt cta-block" style="text-align:center; padding: 70px 0;">
-  <div class="container" style="display:grid; justify-items:center; gap:16px;">
-    <h2 style="font-size: clamp(1.5rem, 3vw, 2rem);">Want to follow along, or be part of a pilot?</h2>
-    <a class="btn btn-primary" href="index.html#get-started">Talk to us about a pilot</a>
-  </div>
-</section>
+</main>
 
-<footer>
-  <div class="container footer-inner">
-    <div class="brand"><img src="assets/logo-icon.png" alt="Get2KnoUrLearners logo">Get2Kno<span class="dot">Ur</span>Learners</div>
-    <p class="fine">Evidence-based, human-centered learner assessment. This site is a private review draft.</p>
+<footer class="footer">
+  <div class="wrap cols">
+    <div>
+      <a class="brand" href="index.html"><img src="assets/logo-icon.png" alt="" width="34" height="34"><span>Get2Kno<span class="ur">Ur</span>Learners</span></a>
+      <p class="soft" style="margin-top:.75rem">Evidence-based, human-centered learner assessment.</p>
+    </div>
+    <p class="soft"><a href="whats-next.html">What's coming</a> · <a href="about.html">About</a></p>
   </div>
 </footer>
 
+<script src="site.js"></script>
 </body>
 </html>

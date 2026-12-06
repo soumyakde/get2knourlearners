@@ -11,69 +11,67 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 
-<nav class="topnav">
-  <div class="topnav-inner">
-    <div class="brand"><img src="assets/logo-icon.png" alt="Get2KnoUrLearners logo">Get2Kno<span class="dot">Ur</span>Learners</div>
-    <div class="navlinks">
-      <a href="#beyond-the-score">Philosophy</a>
-      <a href="#how-it-works">How It Works</a>
-      <a href="#science">The Science</a>
-      <a href="#features">Features</a>
-      <a href="#different">Why It's Different</a>
-      <a href="#researchers">For Researchers</a>
-      <a href="#get-started">Demo</a>
-      <a href="about.html">About</a>
-    </div>
-    <a class="nav-cta" href="#get-started">Request a Demo</a>
-  </div>
-</nav>
+<div class="strip"><strong>Coming: Get2KnoUrLearners 2.0.</strong> A version built for organizations to run their own programs. In design; not yet released. <a href="whats-next.html">See what changes →</a></div>
 
-<div class="coming-strip">
-  <div class="coming-strip-inner">
-    <span><strong>Coming: Get2KnoUrLearners 2.0.</strong> A version built for organizations to run their own programs. In design; not yet released.</span>
-    <a href="whats-next.html">See what changes →</a>
-  </div>
-</div>
-
-<header class="hero">
-  <canvas id="mosaic-canvas" aria-hidden="true"></canvas>
-  <div class="hero-inner">
-    <div class="hero-text">
-    <span class="eyebrow">Evidence-based learner assessment</span>
-    <h1>See the whole learner —<br><em>not just the score.</em></h1>
-    <p class="hero-sub">A test score alone can't tell you why a learner is thriving, struggling, or quietly checked out. One-click, evidence-based assessment of content knowledge, engagement, and motivation — no statistics background, no coding required.</p>
-    <p class="hero-support">Built for teachers, trainers, and program leaders who need a real picture of how learners are doing — not just whether they got the answer right.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-primary" href="#get-started">Request a Demo</a>
-      <a class="btn btn-ghost" href="#how-it-works">See How It Works ↓</a>
-    </div>
-    </div>
-    <div class="hero-video">
-      <div class="video-frame">
-        <iframe src="https://www.youtube.com/embed/GKzvQl7Ed8o" title="Get2KnoUrLearners - An Evidence-based Learning Assessment Platform" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-    </div>
+<header class="sitebar">
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="assets/logo-icon.png" alt="" width="34" height="34"><span>Get2Kno<span class="ur">Ur</span>Learners</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+    <ul>
+      <li><a href="#beyond-the-score">Philosophy</a></li>
+      <li><a href="#how-it-works">How it works</a></li>
+      <li><a href="#science">The science</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="whats-next.html">What's coming</a></li>
+      <li><a href="about.html">About</a></li>
+      <li class="nav-demo"><a class="btn" href="#get-started"><span>Request a Demo</span><span class="arr" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
+    </nav>
+    <a class="btn" href="#get-started"><span>Request a Demo</span><span class="arr" aria-hidden="true">&rarr;</span></a>
   </div>
 </header>
 
-<section class="block" id="beyond-the-score">
-  <div class="container">
-    <div class="block-head">
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-card">
+      <span class="eyebrow">Evidence-based learner assessment</span>
+      <h1>See the whole learner — <em>not just the score.</em></h1>
+      <p class="lede">A test score alone can't tell you why a learner is thriving, struggling, or quietly checked out. One-click, evidence-based assessment of content knowledge, engagement, and motivation — no statistics background, no coding required.</p>
+      <p class="hero-support">Built for teachers, trainers, and program leaders who need a real picture of how learners are doing — not just whether they got the answer right.</p>
+      <div class="actions">
+        <a class="btn" href="#get-started"><span>Request a Demo</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-ghost" href="#how-it-works">See how it works</a>
+      </div>
+    </div>
+    <div class="mosaic" aria-hidden="true">
+      <i class="t1"></i><i class="t2"></i><i class="t3"></i><i class="t4"></i><i class="t5"></i>
+      <i class="t6"></i><i class="t7"></i><i class="t8"></i><i class="t9"></i><i class="t10"></i>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="beyond-the-score">
+  <div class="wrap">
+    <div class="head">
       <span class="eyebrow">The philosophy</span>
       <h2>Beyond the score</h2>
-      <p class="measure" style="color:var(--ink-soft); font-size:1rem;">A single test score can't explain why one learner thrives and another quietly disengages. Get2KnoUrLearners looks at three more dimensions most assessment tools never touch — measured continuously, not just at the end.</p>
+      <p>A single test score can't explain why one learner thrives and another quietly disengages. Get2KnoUrLearners looks at three more dimensions most assessment tools never touch — measured continuously, not just at the end.</p>
     </div>
-    <div class="science-grid">
-      <div class="instrument-card">
+    <div class="cards plain">
+      <article class="card">
         <h3>Cognitive Engagement</h3>
         <p>How a learner actually perceives and connects with what they're being taught — not just whether they can recite it back.</p>
         <ul>
           <li>Content perception: is the material coherent, plausible, credible, comprehensible?</li>
           <li>Individual factors: attention, personal relevance, cultural orientation</li>
         </ul>
-      </div>
-      <div class="instrument-card">
+      </article>
+      <article class="card">
         <h3>Situational Motivation (research version)</h3>
         <p>Why a learner engages with the material — tracked module by module across the whole course, not assumed to stay constant.</p>
         <ul>
@@ -82,8 +80,8 @@
           <li>External regulation</li>
           <li>Amotivation</li>
         </ul>
-      </div>
-      <div class="instrument-card">
+      </article>
+      <article class="card">
         <h3>Situational Cognitive Engagement</h3>
         <p>How a learner engages with the work itself, moment to moment, across every task and project in the course.</p>
         <ul>
@@ -91,277 +89,175 @@
           <li>Effort and persistence</li>
           <li>Experience of flow</li>
         </ul>
-      </div>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="block" id="how-it-works">
-  <div class="container">
-    <div class="block-head">
+<section class="section" id="how-it-works">
+  <div class="wrap">
+    <div class="head">
       <span class="eyebrow">How it works</span>
       <h2>From content to a whole-learner picture — automatically</h2>
     </div>
-    <div class="flow">
-      <div class="flow-step">
-        <span class="num">01 / DELIVER</span>
-        <h3>Deliver</h3>
-        <p>Learners move through your content in sequence, answering built-in checks for understanding as they go.</p>
-      </div>
-      <div class="flow-step">
-        <span class="num">02 / CAPTURE</span>
-        <h3>Capture</h3>
-        <p>Each learner responds to published, peer-reviewed instruments measuring what they know, how engaged and motivated they feel, and short reflections in their own words.</p>
-      </div>
-      <div class="flow-step">
-        <span class="num">03 / ANALYZE</span>
-        <h3>Analyze</h3>
-        <p>The platform scores assessments automatically, runs the statistics researchers do by hand — t-tests, ANOVA, repeated-measures ANOVA — and codes open reflections with AI.</p>
-      </div>
-      <div class="flow-step">
-        <span class="num">04 / UNDERSTAND</span>
-        <h3>Understand</h3>
-        <p>Every learner's results bring together what they learned with how and why they engaged — delivered instantly, with guided, cited interpretation. The research version also offers a composite index.</p>
-      </div>
+    <ol class="steps four">
+      <li><span class="tag">01 / Deliver</span><h3>Deliver</h3><p>Learners move through your content in sequence, answering built-in checks for understanding as they go.</p></li>
+      <li><span class="tag">02 / Capture</span><h3>Capture</h3><p>Each learner responds to survey instruments adapted from published, peer-reviewed research, measuring what they know, how engaged and motivated they feel, and short reflections in their own words.</p></li>
+      <li><span class="tag">03 / Analyze</span><h3>Analyze</h3><p>The platform scores assessments automatically, runs the statistics researchers do by hand — t-tests, ANOVA, repeated-measures ANOVA — and gives a first, rough view of learners' open reflections through AI-assisted inductive and deductive thematic analysis, which educators read and check.</p></li>
+      <li><span class="tag">04 / Understand</span><h3>Understand</h3><p>Every learner's results bring together what they learned with how and why they engaged — results are one click away, with guided, cited interpretation. The research version also offers a composite index.</p></li>
+    </ol>
+    <div class="block block-saffron block-wide pull" style="margin-top:1rem">
+      <p class="quote" style="margin:0">&ldquo;No spreadsheets. No statistical software. No separate qualitative coding tool. One platform, one click.&rdquo;</p>
     </div>
-    <p class="callout">"No spreadsheets. No statistical software. No separate qualitative coding tool. One platform, one click."</p>
   </div>
 </section>
 
-<section class="block alt" id="science">
-  <div class="container">
-    <div class="block-head">
+<section class="section" id="science">
+  <div class="wrap">
+    <div class="head">
       <span class="eyebrow">The science</span>
-      <h2>Built on validated research, not guesswork</h2>
-      <p class="measure" style="color:var(--ink-soft); font-size:1rem;">Assessment frameworks are never neutral — they embody a particular view of what learning is and how it should be evidenced. The three dimensions introduced above aren't measured by intuition — each maps to a specific, published, peer-reviewed instrument, adapted for children:</p>
+      <h2>Built on published research, not guesswork</h2>
+      <p>Assessment frameworks are never neutral — they embody a particular view of what learning is and how it should be evidenced. The three dimensions introduced above aren't measured by intuition — each maps to a specific survey instrument from published, peer-reviewed research, adapted for children:</p>
     </div>
-    <div class="science-grid">
-      <div class="instrument-card">
+    <div class="cards plain">
+      <article class="card">
         <h3>Conceptual engagement</h3>
         <p>Measures whether learners find instructional content coherent, credible, plausible, and personally relevant — the conditions research shows are necessary for deep engagement with new ideas.</p>
-        <span class="cite">Heddy et al., 2018</span>
-      </div>
-      <div class="instrument-card">
+        <span class="chip">Heddy et al., 2018</span>
+      </article>
+      <article class="card">
         <h3>Situational engagement</h3>
         <p>Captures engagement, effort, and flow as they actually occur within a specific activity — not as a vague retrospective impression.</p>
-        <span class="cite">Rotgans &amp; Schmidt, 2011</span>
-      </div>
-      <div class="instrument-card">
+        <span class="chip">Rotgans &amp; Schmidt, 2011</span>
+      </article>
+      <article class="card">
         <h3>Situational motivation (research version)</h3>
         <p>Grounded in Self-Determination Theory, distinguishing intrinsic interest from external pressure — because why a learner engages matters as much as whether they do.</p>
-        <span class="cite">Guay et al., 2000</span>
-      </div>
+        <span class="chip">Guay et al., 2000</span>
+      </article>
     </div>
-    <div class="rigor-note">
-      <p><strong style="color:var(--ink); font-family: var(--font-body);">Rigor under the hood.</strong> The research version reports construct reliability and item-level (IRT) analysis, with transparent, versioned scoring — built on the psychometric standards a peer-reviewed study would use.</p>
+    <div class="cards two" style="margin-top:1rem">
+      <article class="card plain">
+        <h3 style="padding-right:0">Rigor under the hood</h3>
+        <p>The research version reports construct reliability and item-level (IRT) analysis, with transparent, versioned scoring — built on the psychometric standards a peer-reviewed study would use.</p>
+      </article>
+      <article class="card plain">
+        <h3 style="padding-right:0">The qualitative side is just as transparent</h3>
+        <p>Reflections are coded using an established thematic analysis framework, adapted for AI-assisted coding at scale — not an ad-hoc prompt. Every theme links through its category and sub-category to the learner responses behind it, so each one can be checked against what learners actually wrote.</p>
+        <p class="refs">
+          Braun, V., &amp; Clarke, V. (2006). Using thematic analysis in psychology. <em>Qualitative Research in Psychology, 3</em>(2), 77–101. <a href="https://doi.org/10.1191/1478088706qp063oa">doi.org/10.1191/1478088706qp063oa</a><br>
+          De Paoli, S. (2024). Performing an inductive thematic analysis of semi-structured interviews with a large language model: An exploration and provocation on the limits of the approach. <em>Social Science Computer Review, 42</em>(4), 997–1019. <a href="https://doi.org/10.1177/08944393231220483">doi.org/10.1177/08944393231220483</a>
+        </p>
+      </article>
     </div>
-    <div class="rigor-note" style="margin-top: 16px;">
-      <p><strong style="color:var(--ink); font-family: var(--font-body);">The qualitative side is just as transparent.</strong> Reflections are coded using an established thematic analysis framework, adapted for AI-assisted coding at scale — not an ad-hoc prompt. Every theme traces back to the theory it's grounded in, and to exactly which learner said what.</p>
-      <p class="fine" style="margin-top: 10px; line-height: 1.7;">
-        Braun, V., &amp; Clarke, V. (2006). Using thematic analysis in psychology. <em>Qualitative Research in Psychology, 3</em>(2), 77–101. <a href="https://doi.org/10.1191/1478088706qp063oa" style="color: var(--gold);">doi.org/10.1191/1478088706qp063oa</a><br>
-        De Paoli, S. (2024). Performing an inductive thematic analysis of semi-structured interviews with a large language model. <em>Social Science Computer Review, 42</em>(4), 997–1019. <a href="https://doi.org/10.1177/08944393231220483" style="color: var(--gold);">doi.org/10.1177/08944393231220483</a>
-      </p>
-    </div>
-    <p class="fine">Every instrument is fully swappable — bring your own validated scale, or use ours.</p>
+    <p class="fine" style="margin-top:1.25rem">Every instrument is fully swappable — bring your own scale, or use ours.</p>
+    <p class="refs" style="margin-top:1.25rem">
+      <strong>Instrument sources.</strong><br>
+      Heddy, B. C., Taasoobshirazi, G., Chancey, J. B., &amp; Danielson, R. W. (2018). Developing and validating a conceptual change cognitive engagement instrument. <em>Frontiers in Education, 3</em>, 43. <a href="https://doi.org/10.3389/feduc.2018.00043">doi.org/10.3389/feduc.2018.00043</a><br>
+      Rotgans, J. I., &amp; Schmidt, H. G. (2011). Cognitive engagement in the problem-based learning classroom. <em>Advances in Health Sciences Education, 16</em>(4), 465–479. <a href="https://doi.org/10.1007/s10459-011-9272-9">doi.org/10.1007/s10459-011-9272-9</a><br>
+      Guay, F., Vallerand, R. J., &amp; Blanchard, C. (2000). On the assessment of situational intrinsic and extrinsic motivation: The Situational Motivation Scale (SIMS). <em>Motivation and Emotion, 24</em>(3), 175–213. <a href="https://doi.org/10.1023/A:1005614228250">doi.org/10.1023/A:1005614228250</a> (research version only)
+    </p>
   </div>
 </section>
 
-<section class="block" id="features">
-  <div class="container">
-    <div class="block-head">
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="head">
       <span class="eyebrow">Features</span>
       <h2>Everything a non-technical educator needs — nothing they don't</h2>
-      <p class="fine" style="margin-top:0;">The features below describe the research version, in pilot use. <a href="whats-next.html" style="color: var(--gold);">See what is changing in 2.0 →</a></p>
+      <p class="fine">The features below describe the research version, in pilot use. <a href="whats-next.html">See what is changing in 2.0 →</a></p>
     </div>
-  </div>
-  <div class="container" style="padding: 0;">
-    <div class="feat-grid">
-      <div class="feat-cell">
-        <h3>One-click AI qualitative analysis</h3>
-        <p>Reflections coded automatically against your themes, with every theme traceable back to exactly who said what.</p>
-      </div>
-      <div class="feat-cell">
-        <h3>Automatic statistics</h3>
-        <p>Means, medians, histograms, box plots, t-tests, ANOVA, and repeated-measures ANOVA — generated and explained without a stats course.</p>
-      </div>
-      <div class="feat-cell">
-        <h3>Built-in interpretation guides</h3>
-        <p>Every result — statistical or qualitative — comes with a plain-language explanation of what it means, cited to college-level statistics textbooks and peer-reviewed journals. No trip to the library, no separate research, right where the finding appears.</p>
-      </div>
-      <div class="feat-cell">
-        <h3>Composite Competency Index (research version)</h3>
-        <p>Content knowledge, engagement and motivation brought together and tracked longitudinally over the full course.</p>
-      </div>
-      <div class="feat-cell">
-        <h3>Fully customizable instruments</h3>
-        <p>Every assessment and survey lives in a plain text file — editable in minutes by anyone comfortable with a word processor. No developer required.</p>
-      </div>
-      <div class="feat-cell">
-        <h3>Cohort and individual views</h3>
-        <p>Drill from a class-wide trend down to one learner's specific answer, instantly.</p>
-      </div>
-      <div class="feat-cell">
-        <h3>Export anytime</h3>
-        <p>Pull any slice of the data to CSV for your own further analysis — no lock-in.</p>
-      </div>
+    <div class="cards plain">
+      <article class="card"><h3>AI-assisted qualitative analysis</h3><p>AI-assisted inductive and deductive thematic analysis gives a first, rough view of what learners say about the curriculum or program; educators read and check it. Every theme links through its category and sub-category to the learner responses behind it.</p></article>
+      <article class="card"><h3>Automatic statistics</h3><p>Means, medians, histograms, box plots, t-tests, ANOVA, and repeated-measures ANOVA — generated and explained without a stats course.</p></article>
+      <article class="card"><h3>Built-in interpretation guides</h3><p>Every result — statistical or qualitative — comes with a plain-language explanation of what it means, cited to college-level statistics textbooks and peer-reviewed journals. No trip to the library, no separate research, right where the finding appears.</p></article>
+      <article class="card"><h3>Composite Competency Index (research version)</h3><p>Content knowledge, engagement and motivation brought together and tracked longitudinally over the full course.</p></article>
+      <article class="card"><h3>Fully customizable instruments</h3><p>Every assessment and survey lives in a plain text file — editable in minutes by anyone comfortable with a word processor. No developer required.</p></article>
+      <article class="card"><h3>Cohort and individual views</h3><p>Drill from a class-wide trend down to one learner's specific answer with a click.</p></article>
+      <article class="card span-all"><h3>Export anytime</h3><p>Pull any slice of the data to CSV for your own further analysis — no lock-in.</p></article>
     </div>
   </div>
 </section>
 
-<section class="block alt" id="different">
-  <div class="container">
-    <div class="block-head">
+<section class="section" id="different">
+  <div class="wrap">
+    <div class="head">
       <span class="eyebrow">Why this is different</span>
       <h2>Not another analysis tool. Not another LMS.</h2>
+      <p>Powerful tools already exist for qualitative coding and for statistical analysis. Powerful LMS platforms already exist for delivering content and tracking clicks. What doesn't exist is a no-code platform that brings collection, analysis and interpretation together in one place: from content delivery, to survey instruments adapted from published research, to automatic scoring and AI-assisted coding, to a readable picture of each learner — without a researcher, a statistician, or a developer at any step.</p>
     </div>
-    <p class="framing">Powerful tools already exist for qualitative coding — Quirkos, ATLAS.ti, HyperRESEARCH — and for statistical analysis — R, SPSS, SAS. Powerful LMS platforms already exist for delivering content and tracking clicks. What doesn't exist is a no-code platform that closes the entire loop: from content delivery, to validated qual+quant instrument administration, to automatic scoring and AI-assisted coding, to an interpretable picture of each learner — without a researcher, a statistician, or a developer at any step.</p>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" aria-label="Comparison table">
       <table class="cmp">
         <thead>
           <tr>
-            <th>Capability</th>
-            <th>Qual tools<br><span style="font-weight:400; text-transform:none; letter-spacing:0;">Quirkos, ATLAS.ti, HyperRESEARCH</span></th>
-            <th>Stats packages<br><span style="font-weight:400; text-transform:none; letter-spacing:0;">R, SPSS, SAS</span></th>
-            <th>Typical LMS</th>
-            <th class="col-us">Get2KnoUrLearners</th>
+            <th scope="col">Capability</th>
+            <th scope="col">Qualitative-coding software</th>
+            <th scope="col">Statistics software</th>
+            <th scope="col">Learning management systems</th>
+            <th scope="col" class="col-us">Get2KnoUrLearners</th>
           </tr>
         </thead>
         <tbody>
-          <tr>
-            <td>Delivers content to learners</td>
-            <td class="no">✗</td><td class="no">✗</td><td class="yes">✓</td><td class="col-us yes">✓</td>
-          </tr>
-          <tr>
-            <td>Collects research-based engagement/motivation data natively</td>
-            <td class="no">✗</td><td class="no">✗</td><td class="no">Behavioral logs only</td><td class="col-us yes">✓</td>
-          </tr>
-          <tr>
-            <td>Automatic statistical analysis</td>
-            <td class="no">Export required</td><td class="no">Requires expertise</td><td class="no">✗</td><td class="col-us yes">✓ No expertise needed</td>
-          </tr>
-          <tr>
-            <td>AI-assisted qualitative coding with citation traceability</td>
-            <td class="no">Partial</td><td class="no">✗</td><td class="no">✗</td><td class="col-us yes">✓</td>
-          </tr>
-          <tr>
-            <td>Composite content + engagement + motivation index</td>
-            <td class="no">✗</td><td class="no">✗</td><td class="no">✗</td><td class="col-us yes">✓ Research version</td>
-          </tr>
-          <tr>
-            <td>Requires no code, no stats background</td>
-            <td class="no">✗</td><td class="no">✗</td><td class="no">Varies</td><td class="col-us yes">✓</td>
-          </tr>
-          <tr>
-            <td>Built-in, cited interpretation guidance</td>
-            <td class="no">✗</td><td class="no">✗</td><td class="no">✗</td><td class="col-us yes">✓ No library trip needed</td>
-          </tr>
+          <tr><th scope="row">Delivers content to learners</th><td class="no" data-label="Qualitative-coding software"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="no" data-label="Statistics software"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="yes" data-label="Learning management systems"><span class="val"><span aria-hidden="true">✓</span><span class="sr">Yes</span></span></td><td class="col-us yes" data-label="Get2KnoUrLearners"><span class="val"><span aria-hidden="true">✓</span><span class="sr">Yes</span></span></td></tr>
+          <tr><th scope="row">Collects research-based engagement/motivation data natively</th><td class="no" data-label="Qualitative-coding software"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="no" data-label="Statistics software"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="no" data-label="Learning management systems"><span class="val">Behavioral logs only</span></td><td class="col-us yes" data-label="Get2KnoUrLearners"><span class="val"><span aria-hidden="true">✓</span><span class="sr">Yes</span></span></td></tr>
+          <tr><th scope="row">Automatic statistical analysis</th><td class="no" data-label="Qualitative-coding software"><span class="val">Export required</span></td><td class="no" data-label="Statistics software"><span class="val">Requires expertise</span></td><td class="no" data-label="Learning management systems"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="col-us yes" data-label="Get2KnoUrLearners"><span class="val"><span aria-hidden="true">✓</span> <span class="sr">Yes: </span>No expertise needed</span></td></tr>
+          <tr><th scope="row">AI-assisted qualitative coding with citation traceability</th><td class="no" data-label="Qualitative-coding software"><span class="val">Varies</span></td><td class="no" data-label="Statistics software"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="no" data-label="Learning management systems"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="col-us yes" data-label="Get2KnoUrLearners"><span class="val"><span aria-hidden="true">✓</span><span class="sr">Yes</span></span></td></tr>
+          <tr><th scope="row">Composite content + engagement + motivation index</th><td class="no" data-label="Qualitative-coding software"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="no" data-label="Statistics software"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="no" data-label="Learning management systems"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="col-us yes" data-label="Get2KnoUrLearners"><span class="val"><span aria-hidden="true">✓</span> <span class="sr">Yes: </span>Research version</span></td></tr>
+          <tr><th scope="row">Requires no code, no stats background</th><td class="no" data-label="Qualitative-coding software"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="no" data-label="Statistics software"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="no" data-label="Learning management systems"><span class="val">Varies</span></td><td class="col-us yes" data-label="Get2KnoUrLearners"><span class="val"><span aria-hidden="true">✓</span><span class="sr">Yes</span></span></td></tr>
+          <tr><th scope="row">Built-in, cited interpretation guidance</th><td class="no" data-label="Qualitative-coding software"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="no" data-label="Statistics software"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="no" data-label="Learning management systems"><span class="val"><span aria-hidden="true">✗</span><span class="sr">No</span></span></td><td class="col-us yes" data-label="Get2KnoUrLearners"><span class="val"><span aria-hidden="true">✓</span> <span class="sr">Yes: </span>No library trip needed</span></td></tr>
         </tbody>
       </table>
     </div>
   </div>
 </section>
 
-<section class="block" id="researchers">
-  <div class="container">
-    <div class="block-head">
+<section class="section" id="researchers">
+  <div class="wrap">
+    <div class="head">
       <span class="eyebrow">For researchers &amp; partners</span>
       <h2>Where this came from</h2>
     </div>
     <div class="research-layout">
-      <div class="research-body">
+      <div>
         <p>Get2KnoUrLearners started as a solution to a real research problem: existing survey and learning platforms couldn't support the sequential, module-linked, mixed-methods data collection a rigorous longitudinal study required. Rather than force a study design to fit an off-the-shelf tool, the platform was built from the ground up around what evidence-based learning research actually needs.</p>
         <p>That origin matters. It means every design decision — the instrument choices, the scoring transparency, the audit trail — was made under the same standards a peer-reviewed study is held to, not retrofitted after the fact for a product pitch.</p>
-        <p>Get2KnoUrLearners is currently in active pilot deployment, used by more than 100 students across real classrooms under its research working name, Basics4AI. The capabilities shown on this site are those of this research version, used with real learners and real data. Get2KnoUrLearners 2.0, a version built for organizations to run their own programs, is in design and not yet released. <a href="whats-next.html" style="color: var(--gold); font-weight: 600;">What is changing →</a></p>
-        <p><a href="about.html" style="color: var(--gold); font-weight: 600;">Read more about the researcher behind the platform →</a></p>
+        <p>Get2KnoUrLearners is currently in active pilot deployment, used by learners under its research working name, Basics4AI, and was developed through doctoral research in libraries, community centers and youth programs in Western New York. More than 130 learners took part, and the platform was tested with 102. The capabilities shown on this site are those of this research version. Get2KnoUrLearners 2.0, a version built for organizations to run their own programs, is in design and not yet released. <a href="whats-next.html">What is changing →</a></p>
+        <p><a href="about.html">Read more about the researcher behind the platform →</a></p>
       </div>
-      <div class="vision-box">
+      <aside class="vision">
         <span class="eyebrow">The longer vision</span>
         <p>The goal isn't a one-time assessment tool — it's a sustainable ecosystem for ongoing, high-integrity education research. Used longitudinally, the platform can help build a per-learner picture that evolves over time: not just what a student knows today, but how their interests, engagement, and motivation are developing. Democratizing this kind of evaluation, so any educator or program leader can access research-grade insight without a research team, is the underlying goal.</p>
-        <a class="btn btn-ghost" href="#get-started">Partner with us →</a>
-      </div>
+        <a class="btn" href="#get-started"><span>Partner with us</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+      </aside>
     </div>
   </div>
 </section>
 
-<section class="block alt" id="demo">
-  <div class="container">
-    <div class="block-head">
-      <span class="eyebrow">See it in action</span>
-      <h2>Guided dashboard tours</h2>
-      <p class="fine">Recorded during our active pilot — you may notice references to "Basics4AI," the platform's research working name during this validation phase.</p>
-    </div>
-
-    <div class="overview-video">
-      <h3>Start here: the overview presentation</h3>
-      <div class="video-frame">
-        <iframe src="https://www.youtube.com/embed/lMNqoV28ipo" title="Get2KnoUrLearners overview presentation" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-    </div>
-
-    <div class="tour-tabs" role="tablist">
-      <button class="tour-tab" data-tour="student" role="tab" aria-selected="true">Student Dashboard <span class="dur">2:31</span></button>
-      <button class="tour-tab" data-tour="teacher" role="tab" aria-selected="false">Teacher Dashboard <span class="dur">3:06</span></button>
-      <button class="tour-tab" data-tour="admin" role="tab" aria-selected="false">Admin Dashboard <span class="dur">3:19</span></button>
-    </div>
-
-    <!-- Teacher Dashboard sub-tabs: only shown when the Teacher tour is a single combined video with chapters -->
-    <div class="tour-subtabs" id="teacher-subtabs">
-      <button class="tour-subtab" aria-selected="true">Full tour</button>
-    </div>
-
-    <div class="tour-panels">
-      <div class="tour-panel active" data-panel="student">
-        <div class="video-frame">
-          <iframe src="https://www.youtube.com/embed/PWHY_AEjsgs" title="Get2KnoUrLearners Student Dashboard Tour" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-      </div>
-
-      <div class="tour-panel" data-panel="teacher">
-        <div class="video-frame">
-          <iframe src="https://www.youtube.com/embed/cf2JFsfb7qg" title="Get2KnoUrLearners Teacher Dashboard Tour" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-      </div>
-
-      <div class="tour-panel" data-panel="admin">
-        <div class="video-frame">
-          <iframe src="https://www.youtube.com/embed/v6QxyKjMSbM" title="Get2KnoUrLearners Admin Dashboard Tour" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<script>
-  (function () {
-    var tabs = document.querySelectorAll('.tour-tab');
-    var panels = document.querySelectorAll('.tour-panel');
-    tabs.forEach(function (tab) {
-      tab.addEventListener('click', function () {
-        tabs.forEach(function (t) { t.setAttribute('aria-selected', 'false'); });
-        tab.setAttribute('aria-selected', 'true');
-        var target = tab.getAttribute('data-tour');
-        panels.forEach(function (p) {
-          p.classList.toggle('active', p.getAttribute('data-panel') === target);
-        });
-        var subtabs = document.getElementById('teacher-subtabs');
-        subtabs.classList.toggle('show', target === 'teacher');
-      });
-    });
-  })();
-</script>
-
-<section class="block" id="get-started">
-  <div class="container cta-block">
+<section class="section" id="get-started">
+  <div class="wrap center">
     <span class="eyebrow">Get started</span>
     <h2>See what your learners aren't telling you yet.</h2>
-    <p class="hero-sub">No commitment, no cost to explore — pick a time below for a 15-minute conversation about whether this fits what you're trying to understand about your learners.</p>
-    <div id="cal-booking-inline" class="cal-inline-frame"></div>
+    <p class="lede">Pick a time below for a free 15-minute conversation about whether this fits what you want to understand about your learners.</p>
+    <div id="cal-booking-inline" class="cal-card"></div>
     <noscript>
-      <a class="btn btn-primary" href="https://cal.com/soumyade/demo-call">Book a Demo Call →</a>
+      <p><a class="btn" href="https://cal.com/soumyade/demo-call"><span>Book a Demo Call</span><span class="arr" aria-hidden="true">&rarr;</span></a></p>
     </noscript>
   </div>
 </section>
 
+</main>
+
+<footer class="footer">
+  <div class="wrap cols">
+    <div>
+      <a class="brand" href="index.html"><img src="assets/logo-icon.png" alt="" width="34" height="34"><span>Get2Kno<span class="ur">Ur</span>Learners</span></a>
+      <p class="soft" style="margin-top:.75rem">Evidence-based, human-centered learner assessment.</p>
+    </div>
+    <p class="soft"><a href="whats-next.html">What's coming</a> · <a href="about.html">About</a></p>
+  </div>
+</footer>
+
+<script src="site.js"></script>
 <script type="text/javascript">
   (function (C, A, L) {
     let p = function (a, ar) { a.q.push(ar); };
@@ -399,90 +295,6 @@
   });
 
   Cal.ns["demo-call"]("ui", { hideEventTypeDetails: false, layout: "month_view" });
-</script>
-
-<footer>
-  <div class="container footer-inner">
-    <div class="brand"><img src="assets/logo-icon.png" alt="Get2KnoUrLearners logo">Get2Kno<span class="dot">Ur</span>Learners</div>
-    <p class="fine">Evidence-based, human-centered learner assessment. This site is a private review draft.</p>
-  </div>
-</footer>
-
-<script>
-  (function () {
-    var canvas = document.getElementById('mosaic-canvas');
-    var ctx = canvas.getContext('2d');
-    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var facets = [];
-    var W, H;
-
-    function themeColor() {
-      var root = document.documentElement;
-      var dark = root.getAttribute('data-theme') === 'dark' ||
-        (root.getAttribute('data-theme') !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
-      return dark ? [217, 165, 68] : [150, 112, 31];
-    }
-
-    function resize() {
-      var rect = canvas.parentElement.getBoundingClientRect();
-      W = canvas.width = rect.width * devicePixelRatio;
-      H = canvas.height = rect.height * devicePixelRatio;
-      canvas.style.width = rect.width + 'px';
-      canvas.style.height = rect.height + 'px';
-      buildFacets();
-    }
-
-    function buildFacets() {
-      facets = [];
-      var cols = 14, rows = 8;
-      var cw = W / cols, ch = H / rows;
-      for (var r = 0; r < rows; r++) {
-        for (var c = 0; c < cols; c++) {
-          if (Math.random() > 0.42) continue;
-          var x = c * cw, y = r * ch;
-          var jitter = Math.min(cw, ch) * 0.15;
-          facets.push({
-            pts: [
-              [x + Math.random() * jitter, y + Math.random() * jitter],
-              [x + cw - Math.random() * jitter, y + Math.random() * jitter],
-              [x + cw - Math.random() * jitter, y + ch - Math.random() * jitter],
-              [x + Math.random() * jitter, y + ch - Math.random() * jitter]
-            ],
-            delay: (r * cols + c) * 6 + Math.random() * 200,
-            alpha: 0.015 + Math.random() * 0.04
-          });
-        }
-      }
-    }
-
-    function draw(t) {
-      ctx.clearRect(0, 0, W, H);
-      var col = themeColor();
-      for (var i = 0; i < facets.length; i++) {
-        var f = facets[i];
-        var progress = reduced ? 1 : Math.max(0, Math.min(1, (t - f.delay) / 500));
-        if (progress <= 0) continue;
-        ctx.beginPath();
-        ctx.moveTo(f.pts[0][0], f.pts[0][1]);
-        for (var p = 1; p < f.pts.length; p++) ctx.lineTo(f.pts[p][0], f.pts[p][1]);
-        ctx.closePath();
-        ctx.fillStyle = 'rgba(' + col[0] + ',' + col[1] + ',' + col[2] + ',' + (f.alpha * progress) + ')';
-        ctx.fill();
-        ctx.strokeStyle = 'rgba(' + col[0] + ',' + col[1] + ',' + col[2] + ',' + (f.alpha * progress * 0.6) + ')';
-        ctx.lineWidth = 1;
-        ctx.stroke();
-      }
-      if (!reduced && t < 3200) {
-        requestAnimationFrame(draw);
-      }
-    }
-
-    window.addEventListener('resize', resize);
-    resize();
-    requestAnimationFrame(function (t0) {
-      requestAnimationFrame(function (t) { draw(t - t0); });
-    });
-  })();
 </script>
 </body>
 </html>
