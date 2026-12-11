@@ -60,7 +60,7 @@ Grid of feature cards:
 
 - **One-click AI qualitative analysis** — reflections coded automatically against your themes, with every theme traceable back to exactly who said what
 - **Automatic statistics** — means, medians, histograms, box plots, t-tests, ANOVA, and repeated-measures ANOVA, generated and explained without a stats course
-- **Composite Competency Index** — one number per learner blending content knowledge with engagement and motivation, longitudinally, over the full course
+- **Composite Learning Index** — one number per learner blending content knowledge with engagement and motivation, longitudinally, over the full course
 - **Fully customizable instruments** — every assessment and survey lives in a plain text file, editable in minutes by anyone comfortable with a word processor — no developer required
 - **Cohort and individual views** — drill from a class-wide trend down to one learner's specific answer, instantly
 - **Export anytime** — pull any slice of the data to CSV for your own further analysis, no lock-in
